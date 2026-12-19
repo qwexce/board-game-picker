@@ -2,6 +2,7 @@ import random
 from typing import List, Optional
 from fastapi import FastAPI, HTTPException, Query, Response, status
 from pydantic import BaseModel, Field, model_validator
+from fastapi.middleware.cors import CORSMiddleware
 
 app = FastAPI(
     title="Подбор настольной игры для компании",
